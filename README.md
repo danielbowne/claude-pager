@@ -123,11 +123,21 @@ Add to `~/.claude/settings.json`:
 }
 ```
 
-### 5. Install mosquitto-clients
+### 5. Install mosquitto-clients and jq
+
+**Linux (Debian/Ubuntu):**
 
 ```bash
 sudo apt install mosquitto-clients jq
 ```
+
+**macOS:**
+
+```bash
+brew install mosquitto jq
+```
+
+The `mosquitto-clients` package provides `mosquitto_pub` and `mosquitto_sub` which the hook scripts use to talk to the broker. `jq` is used to build and parse JSON payloads.
 
 ### 6. Done
 
