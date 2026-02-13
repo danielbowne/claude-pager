@@ -1,0 +1,45 @@
+#pragma once
+
+// =============================================
+// Waveshare ESP32-S3-Touch-LCD-3.5 pin mapping
+// =============================================
+
+// SPI — LCD (ST7796)
+#define SPI_MISO 2
+#define SPI_MOSI 1
+#define SPI_SCLK 5
+
+#define LCD_CS   -1
+#define LCD_DC    3
+#define LCD_RST  -1
+#define LCD_BL    6
+
+#define LCD_HOR_RES 320
+#define LCD_VER_RES 480
+
+// I2C — Touch (FT6336) + IO Expander (TCA9554)
+#define I2C_SDA 8
+#define I2C_SCL 7
+
+// TCA9554 IO expander at address 0x20
+// Pin 1 = LCD reset (active low)
+#define TCA9554_ADDR 0x20
+#define TCA_LCD_RST  1
+
+// =============================================
+// WiFi — fill these in or use serial config
+// =============================================
+#define WIFI_SSID     "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASS"
+
+// =============================================
+// MQTT
+// =============================================
+#define MQTT_HOST     "192.168.1.100"
+#define MQTT_PORT     1883
+#define MQTT_TOPIC    "claude/status"
+#define MQTT_CLIENT   "claude-pager-esp32"
+
+// Optional MQTT auth (leave empty for anonymous)
+#define MQTT_USER     ""
+#define MQTT_PASS     ""
