@@ -62,13 +62,19 @@ docker compose up -d
 
 ### 2. Configure WiFi and MQTT
 
-Edit `esp32/include/config.h`:
+```bash
+cp esp32/include/config.h.example esp32/include/config.h
+```
+
+Then edit `esp32/include/config.h` with your values:
 
 ```c
 #define WIFI_SSID     "your-wifi"
 #define WIFI_PASSWORD "your-password"
 #define MQTT_HOST     "192.168.x.x"  // your machine's LAN IP
 ```
+
+The real `config.h` is gitignored so your credentials stay local.
 
 ### 3. Flash the ESP32
 
